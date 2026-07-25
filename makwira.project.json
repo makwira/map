@@ -4,9 +4,7 @@
   "$version": "1.0.0",
   "name": "map",
   "tree": {
-    "main": {
-      "$className": "ModuleScript",
-      "$entry": true
-    }
+    "$className": "ModuleScript",
+    "$entry": true
   }
 }
