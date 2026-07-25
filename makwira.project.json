@@ -1,0 +1,12 @@
+{
+  "$makwira": true,
+  "$env": "any",
+  "$version": "1.0.0",
+  "name": "map",
+  "tree": {
+    "main.luau": {
+      "$className": "ModuleScript",
+      "$entry": true
+    }
+  }
+}
